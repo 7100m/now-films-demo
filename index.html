@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#000000">
+  <meta name="description" content="Now Films Agency. Una exploración de historias, imágenes y nuevas formas de mirar. Demo de dirección visual." data-i18n-content="meta.description">
+  <title data-i18n-html="meta.title">Now Films Agency — Historias que se sienten.</title>
+  <meta property="og:title" content="Now Films Agency — Historias que se sienten." data-i18n-content="meta.title">
+  <meta property="og:description" content="Ideas que toman forma. Imágenes que dejan huella. Explora el universo visual de Now Films." data-i18n-content="meta.social">
+  <meta property="og:locale" content="es_EC">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://7100m.github.io/now-films-demo/">
+  <meta property="og:image" content="https://7100m.github.io/now-films-demo/assets/hero.webp">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/hero.webp" as="image" fetchpriority="high">
+  <link rel="stylesheet" href="styles.css">
+  <script src="i18n.js" defer></script>
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#contenido"><span data-i18n="skip">Saltar al contenido</span></a>
+  <header class="site-header" id="cabecera">
+    <a class="brand" href="#inicio" aria-label="Now Films Agency, inicio" data-i18n-aria-label="aria.home">
+      <svg viewBox="80 417 920 250" role="img" aria-label="Now Films Agency"><image href="assets/logo-original.jpg" width="1080" height="1080"/></svg>
+    </a>
+    <nav class="desktop-nav" aria-label="Navegación principal" data-i18n-aria-label="aria.navigation">
+      <a href="#universo"><span data-i18n="nav.work">Universo visual</span></a>
+      <a href="#estudio"><span data-i18n="nav.studio">El estudio</span></a>
+      <a class="nav-contact" href="#contacto"><span data-i18n="nav.contact">Hablemos</span><span class="contact-dot" aria-hidden="true"></span></a>
+    </nav>
+    <div class="header-actions"><button type="button" class="language-switch" role="switch" aria-checked="false" aria-label="Cambiar idioma a inglés" data-language="es"><span>ES</span><span class="language-switch-track" aria-hidden="true"><i></i></span><span>EN</span></button><button class="menu-toggle" type="button" aria-label="Abrir menú" data-i18n-aria-label="aria.openMenu" aria-controls="menu-movil" aria-expanded="false"><span></span><span></span></button></div>
+  </header>
+
+  <main id="contenido">
+    <section class="hero" id="inicio" aria-labelledby="hero-title">
+      <img class="hero-image" src="assets/hero.webp" alt="Imagen de concepto: una cámara de cine y su operador entre luz verde y sombras de un set." data-i18n-alt="hero.alt" width="1672" height="941" fetchpriority="high">
+      <div class="hero-shade"></div>
+      <div class="hero-content wrap">
+        <p class="eyebrow light-label"><span data-i18n="hero.eyebrow">Ideas. Imágenes. Emociones.</span></p>
+        <h1 id="hero-title" data-i18n-html="hero.title">Historias que<br>se sienten<span class="green">.</span></h1>
+        <div class="hero-intro"><p data-i18n-html="hero.intro">Lo que imaginas merece<br>una forma de verse diferente.</p><a class="button button-green" href="#universo"><span data-i18n="hero.explore">Explorar el universo</span></a></div>
+      </div>
+      <div class="hero-caption wrap"><span>Now Films Agency</span><span><span data-i18n="hero.perspective">Una nueva forma de mirar</span></span><span class="scroll-mark" aria-hidden="true"></span></div>
+      <svg class="curve hero-curve" viewBox="0 0 1440 70" preserveAspectRatio="none" aria-hidden="true"><path d="M0 46 C420 90 900 -20 1440 39 L1440 70 L0 70Z"/></svg>
+    </section>
+
+    <section class="manifesto light-section" aria-labelledby="manifesto-title">
+      <div class="wrap manifesto-layout">
+        <p class="eyebrow"><span data-i18n="manifesto.eyebrow">El momento es ahora</span></p>
+        <div><h2 id="manifesto-title" data-i18n-html="manifesto.title">Una idea puede contarse.<br>O puede <span class="underline-green">hacerse sentir.</span></h2><p class="manifesto-copy"><span data-i18n="manifesto.body">Nos mueve ese instante en el que una imagen deja de ser una imagen y se convierte en algo que recuerdas. Ahí empieza el universo de Now.</span></p></div>
+      </div>
+      <div class="discipline-line wrap" aria-label="Nuestro enfoque" data-i18n-aria-label="aria.approach"><span><span data-i18n="discipline.concept">Concepto</span></span><span><span data-i18n="discipline.production">Producción</span></span><span><span data-i18n="discipline.post">Postproducción</span></span></div>
+    </section>
+
+    <section class="work-section light-section" id="universo" aria-labelledby="work-title">
+      <div class="wrap">
+        <div class="section-heading"><div><p class="eyebrow"><span data-i18n="work.eyebrow">Una mirada, muchas posibilidades</span></p><h2 id="work-title" data-i18n-html="work.title"><span data-i18n="nav.work">Universo visual</span><span class="green">.</span></h2></div><p class="section-note" data-i18n-html="work.intro">Tres territorios creativos.<br>Una selección de conceptos para este demo.</p></div>
+        <div class="work-controls"><div class="filters" role="group" aria-label="Filtrar conceptos" data-i18n-aria-label="aria.filters"><button type="button" class="filter active" data-filter="all" aria-pressed="true"><span data-i18n="filter.all">Todo</span></button><button type="button" class="filter" data-filter="documental" aria-pressed="false"><span data-i18n="filter.documentary">Documental</span></button><button type="button" class="filter" data-filter="marca" aria-pressed="false"><span data-i18n="filter.brand">Marca</span></button><button type="button" class="filter" data-filter="musica" aria-pressed="false"><span data-i18n="filter.music">Música</span></button></div><span class="results-note" id="resultados" aria-live="polite">3 conceptos</span></div>
+        <div class="work-grid">
+          <article class="work-card" data-category="documental">
+            <button class="work-image-button" type="button" data-concept="territorio" aria-label="Ver concepto Territorio" data-i18n-aria-label="concept.territorio.button">
+              <img src="assets/territorio.webp" alt="Costa de arena oscura, bosque y oleaje al amanecer; exploración cinematográfica de naturaleza." data-i18n-alt="concept.territorio.alt" width="1672" height="941" loading="lazy">
+              <span class="image-tag"><span data-i18n="work.tag">Concepto visual</span></span><span class="image-action"><span data-i18n="work.explore">Ver concepto</span><span class="plus" aria-hidden="true">+</span></span>
+            </button>
+            <div class="work-info"><h3><span data-i18n="concept.territorio.title">Territorio</span></h3><p><span data-i18n="concept.territorio.category">Documental / Naturaleza</span></p></div>
+          </article>
+          <article class="work-card" data-category="marca">
+            <button class="work-image-button" type="button" data-concept="presencia" aria-label="Ver concepto Presencia" data-i18n-aria-label="concept.presencia.button">
+              <img src="assets/presencia.webp" alt="Retrato editorial iluminado por una franja de luz cálida sobre un fondo oscuro." data-i18n-alt="concept.presencia.alt" width="1672" height="941" loading="lazy">
+              <span class="image-tag"><span data-i18n="work.tag">Concepto visual</span></span><span class="image-action"><span data-i18n="work.explore">Ver concepto</span><span class="plus" aria-hidden="true">+</span></span>
+            </button>
+            <div class="work-info"><h3><span data-i18n="concept.presencia.title">Presencia</span></h3><p><span data-i18n="concept.presencia.category">Marca / Identidad</span></p></div>
+          </article>
+          <article class="work-card" data-category="musica">
+            <button class="work-image-button" type="button" data-concept="pulso" aria-label="Ver concepto Pulso" data-i18n-aria-label="concept.pulso.button">
+              <img src="assets/pulso.webp" alt="Bailarín en movimiento dentro de una arquitectura de concreto con iluminación verde." data-i18n-alt="concept.pulso.alt" width="1672" height="941" loading="lazy">
+              <span class="image-tag"><span data-i18n="work.tag">Concepto visual</span></span><span class="image-action"><span data-i18n="work.explore">Ver concepto</span><span class="plus" aria-hidden="true">+</span></span>
+            </button>
+            <div class="work-info"><h3><span data-i18n="concept.pulso.title">Pulso</span></h3><p><span data-i18n="concept.pulso.category">Música / Movimiento</span></p></div>
+          </article>
+        </div>
+        <p class="concept-disclaimer"><span data-i18n="work.disclaimer">Exploraciones de dirección visual. Las imágenes de esta selección son conceptuales y no representan proyectos de clientes.</span></p>
+      </div>
+    </section>
+
+    <section class="studio-section" id="estudio" aria-labelledby="studio-title">
+      <svg class="curve studio-top" viewBox="0 0 1440 70" preserveAspectRatio="none" aria-hidden="true"><path d="M0 0 H1440 V20 C1000 90 520 -20 0 40Z"/></svg>
+      <div class="wrap studio-layout">
+        <div class="studio-mark" aria-hidden="true"><svg viewBox="365 370 382 338"><image href="assets/monogram-white.png" width="1080" height="1080"/></svg><span class="eyebrow"><span data-i18n="studio.mark">Ideas en movimiento</span></span></div>
+        <div class="studio-copy"><p class="eyebrow green"><span data-i18n="nav.studio">El estudio</span></p><h2 id="studio-title" data-i18n-html="studio.title">Una mirada propia.<br>Una historia<br>compartida<span class="green">.</span></h2><p><span data-i18n="studio.body1">Una buena historia empieza por escuchar. Por encontrar eso que hace única a una idea y darle una voz, un ritmo y una imagen.</span></p><p><span data-i18n="studio.body2">Now es una invitación a crear desde ahí: con intención, curiosidad y una forma de mirar que conecte.</span></p><a class="text-link" href="#contacto"><span data-i18n="studio.contact">Imaginemos lo que viene</span></a></div>
+      </div>
+      <div class="wrap process-layout"><div><p class="eyebrow green"><span data-i18n="process.eyebrow">De la idea a la pantalla</span></p><h2 data-i18n-html="process.title">Todo empieza<br>con un «¿y si…?»</h2></div><div class="process-list">
+        <details open><summary><span data-i18n="process.story">Encontrar la historia</span><span aria-hidden="true"></span></summary><p><span data-i18n="process.storyBody">Escuchar, hacer preguntas y definir el concepto. El mensaje, la emoción y la dirección visual dan forma al punto de partida.</span></p></details>
+        <details><summary><span data-i18n="process.production">Darle vida</span><span aria-hidden="true"></span></summary><p><span data-i18n="process.productionBody">Llevar la idea al set. Pensar la luz, el encuadre, el espacio y cada movimiento para que todo cuente la misma historia.</span></p></details>
+        <details><summary><span data-i18n="process.post">Encontrar su ritmo</span><span aria-hidden="true"></span></summary><p><span data-i18n="process.postBody">Unir imagen, montaje, color y sonido. Darle a cada pieza el tiempo y el acabado que necesita para sentirse completa.</span></p></details>
+      </div></div>
+    </section>
+
+    <section class="contact-section" id="contacto" aria-labelledby="contact-title">
+      <div class="wrap contact-layout"><div class="contact-copy"><p class="eyebrow"><span data-i18n="contact.eyebrow">Lo próximo lo imaginamos juntos</span></p><h2 id="contact-title" data-i18n-html="contact.title">¿Y si lo<br>hacemos<br> real<span>?</span></h2><p data-i18n-html="contact.intro">Cuéntanos qué tienes en mente.<br>Una idea es un buen lugar para empezar.</p><svg class="contact-monogram" viewBox="365 370 382 338" aria-hidden="true"><image href="assets/monogram-black.png" width="1080" height="1080"/></svg></div>
+      <form class="brief-form" id="brief-form">
+        <h3><span data-i18n="form.title">Tu próximo proyecto</span></h3>
+        <div class="form-row"><label><span data-i18n="form.name">Tu nombre</span><input name="name" autocomplete="name" required maxlength="100" placeholder="¿Cómo te llamas?" data-i18n-placeholder="form.namePlaceholder"></label><label><span data-i18n="form.email">Tu correo</span><input name="email" type="email" autocomplete="email" required maxlength="200" placeholder="hola@tumarca.com" data-i18n-placeholder="form.emailPlaceholder"></label></div>
+        <label><span data-i18n="form.type">¿Qué te gustaría crear?</span><span class="select-wrap"><select name="type" aria-label="¿Qué te gustaría crear?" data-i18n-aria-label="form.type" required><option value="" disabled selected data-i18n="form.choose">Selecciona una opción</option><option value="brand" data-i18n="type.brand">Una historia de marca</option><option value="documentary" data-i18n="type.documentary">Un documental</option><option value="music" data-i18n="type.music">Una pieza musical</option><option value="campaign" data-i18n="type.campaign">Contenido para una campaña</option><option value="open" data-i18n="type.open">Una idea por descubrir</option></select><span aria-hidden="true"></span></span></label>
+        <label><span data-i18n="form.idea">La idea</span><textarea name="idea" required minlength="10" maxlength="3000" rows="4" placeholder="El punto de partida, lo que quieres transmitir, lo que te gustaría explorar…" data-i18n-placeholder="form.ideaPlaceholder"></textarea></label>
+        <div class="form-bottom"><p data-i18n-html="form.notice">Demo interactivo: prepara y descarga tu brief.<br>No se envían datos.</p><button class="button button-black" type="submit"><span data-i18n="form.prepare">Preparar mi brief</span></button></div>
+      </form></div>
+    </section>
+  </main>
+
+  <footer class="site-footer"><div class="wrap"><div class="footer-top"><a class="brand footer-brand" href="#inicio" aria-label="Now Films Agency, volver al inicio" data-i18n-aria-label="aria.footerHome"><svg viewBox="80 417 920 250" role="img" aria-label="Now Films Agency"><image href="assets/logo-original.jpg" width="1080" height="1080"/></svg></a><button type="button" class="language-switch" role="switch" aria-checked="false" aria-label="Cambiar idioma a inglés" data-language="es"><span>ES</span><span class="language-switch-track" aria-hidden="true"><i></i></span><span>EN</span></button><a class="back-top" href="#inicio"><span data-i18n="footer.top">Volver al inicio</span></a></div><div class="footer-bottom"><p>© 2026 Now Films Agency</p><p><span data-i18n="footer.notice">Demo de dirección visual · Imágenes de concepto</span></p><span class="footer-word"><span data-i18n="footer.tagline">El momento es ahora.</span></span></div></div></footer>
+
+  <dialog id="menu-movil" class="mobile-menu"><div class="mobile-menu-top"><span class="eyebrow">Now Films Agency</span><button type="button" class="language-switch" role="switch" aria-checked="false" aria-label="Cambiar idioma a inglés" data-language="es"><span>ES</span><span class="language-switch-track" aria-hidden="true"><i></i></span><span>EN</span></button><button type="button" class="close-button" data-close="menu-movil" aria-label="Cerrar menú" data-i18n-aria-label="aria.closeMenu"><span></span><span></span></button></div><nav aria-label="Navegación móvil" data-i18n-aria-label="aria.mobileNavigation"><a href="#universo"><span data-i18n="nav.work">Universo visual</span><span>.</span></a><a href="#estudio"><span data-i18n="nav.studio">El estudio</span><span>.</span></a><a href="#contacto"><span data-i18n="nav.contact">Hablemos</span><span>.</span></a></nav><p class="eyebrow"><span data-i18n="hero.perspective">Una nueva forma de mirar</span></p></dialog>
+
+  <dialog id="concept-dialog" class="concept-dialog" aria-labelledby="concept-title"><button type="button" class="close-button dialog-close" data-close="concept-dialog" aria-label="Cerrar concepto" data-i18n-aria-label="aria.closeConcept"><span></span><span></span></button><img id="concept-image" alt="" width="1672" height="941"><div class="concept-body"><p class="eyebrow" id="concept-category"></p><h2 id="concept-title"></h2><p id="concept-description"></p><div class="concept-facts"><p><span><span data-i18n="concept.directionLabel">La mirada</span></span><strong id="concept-direction"></strong></p><p><span><span data-i18n="concept.languageLabel">El lenguaje</span></span><strong id="concept-language"></strong></p></div><p class="modal-note"><span data-i18n="concept.notice">Concepto ilustrativo creado para este demo.</span></p><a class="button button-green" href="#contacto" id="concept-contact"><span data-i18n="concept.contact">Imaginemos una historia así</span></a></div></dialog>
+
+  <dialog id="brief-dialog" class="brief-dialog" aria-labelledby="brief-title"><button type="button" class="close-button" data-close="brief-dialog" aria-label="Cerrar brief" data-i18n-aria-label="aria.closeBrief"><span></span><span></span></button><p class="eyebrow green"><span data-i18n="brief.eyebrow">Una idea, un comienzo</span></p><h2 id="brief-title" data-i18n-html="brief.title">Ya tenemos un<br>punto de partida<span class="green">.</span></h2><p class="brief-intro"><span data-i18n="brief.intro">Este es el resumen de tu idea. Puedes descargarlo y seguir dándole forma.</span></p><dl id="brief-summary"></dl><button type="button" id="download-brief" class="button button-green"><span data-i18n="brief.download">Descargar mi brief</span></button><p class="modal-note"><span data-i18n="brief.notice">El archivo se genera en tu dispositivo. No se ha enviado ningún mensaje.</span></p></dialog>
+  <noscript><p class="noscript-note"><span data-i18n="noscript">Puedes recorrer toda la web. Activa JavaScript para abrir los conceptos, usar los filtros y preparar tu brief.</span></p></noscript>
+  <p id="language-announcement" class="sr-only" role="status" aria-live="polite" aria-atomic="true"></p>
+</body>
+</html>
